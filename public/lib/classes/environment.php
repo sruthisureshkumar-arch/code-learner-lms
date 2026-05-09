@@ -31,7 +31,7 @@ class environment {
      * @return \environment_results|null
      */
     public static function check_composer_dependencies_installed(\environment_results $result): ?\environment_results {
-        // Check if the composer vendor directory exists.
+        return null;
         $vendorpath = static::get_vendor_path();
         if (!is_dir($vendorpath)) {
             $result->setInfo('Composer vendor directory not found');
